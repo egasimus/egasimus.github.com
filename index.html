@@ -70,14 +70,15 @@
         .card { position: fixed; top: 1rem; left: 1rem; }
         .history { margin-left: 40ch }
       }
-      @media screen and (max-width: 960px) {
+      @media screen and (max-width: 1280px) {
         .card { position: relative }
         .page, footer, td { max-width: none !important }
         tr { display: flex; flex-flow: column nowrap }
         td { padding: 0.5rem; max-width: auto !important }
         td p { margin: 0 0 0.5rem }
         td p:last-child { margin-bottom: 0 }
-        td:nth-child(3) ul { display: flex; flex-flow: row wrap; gap: 0 0.5rem }
+        td:nth-child(3) ul { display: flex; flex-flow: column nowrap; gap: 0 0.5rem; margin-left: -0.5rem; margin-right: -0.5rem }
+        td:nth-child(3) li { margin: 0 0 0.33rem; }
         footer { padding: 0.5rem 1rem }
       }
       @media print {
@@ -145,8 +146,8 @@
               <em><a href="https://archive.is/lR2Ua">Hack.bg</a></em><br>
             </td>
             <td>
-              <p><strong>Built and maintained <a href="https://nixos.org/">NixOS</a>-based <a href="https://en.wikipedia.org/wiki/Infrastructure_as_code">IaC</a> stack</strong> of self-hosted internal applications.</p>
-              <p>Launched greenfield projects with <a href="https://rust-lang.org/">Rust</a>, <a href="https://webassembly.org/index.html">WebAssembly</a>, and <a href="https://www.typescriptlang.org/">TypeScript</a> based on distributed ledger platforms.</p>
+              <p><strong>Deployed and maintained self-hosted FOSS backoffice stack</strong> based on <a href="https://nixos.org/">NixOS</a>. </p>
+              <p>Built and shipped greenfield projects with <a href="https://rust-lang.org/">Rust</a>, <a href="https://webassembly.org/index.html">WebAssembly</a>, and <a href="https://www.typescriptlang.org/">TypeScript</a> based on distributed ledger platforms.</p>
               <p>Designed, implemented, and maintained open source and in-house frameworks, tooling, and utilities (<a href="https://262.ecma-international.org/">ECMAScript</a>, <a href="https://deno.com/">Deno</a>).</p>
               <p>Developed CI workflow to dockerize <a href="https://nextjs.org/">Next.js</a> websites and deploy them <a href="https://vercel.com/"><em>sans</em> Vercel lock-in</a>.</p>
               <!--<p>Dealt with the 2022Q2 ESM crisis: Node 16 and TypeScript simultaneously evolved in opposite directions, breaking the very ES Module-based workflows they were nudging people towards. Ubik to the rescue, generating ubiquitously usable TS/ESM/CJS packages using some AST rewriting.</p>-->
@@ -216,9 +217,9 @@
               <em>Freelance.</em><br>
             </td>
             <td>
-              <p><strong>Toured the continent</strong> by hitch-hike, train, and ferry. Established multicultural immersion. Learned about how different people live.</p>
-              <p>Enjoyed outcomes of my first 5 years of success, occasionally supplementing income with low-stakes client work.</p>
+              <p>Enjoyed the spoils of my first 5 years of success, occasionally supplementing income with low-stakes client work.</p>
               <p>Wrote an experimental piece of live-editable community software (<a href="https://nodejs.org/en">Node.js</a>, <a href="https://vuejs.org/">Vue.js</a>, <a href="https://www.docker.com/">Docker</a>).</p>
+              <p>Toured the continent by hitch-hike, train, and ferry, establishing multicultural immersion.</p>
             </td>
             <td class="projects">
               <ul>
