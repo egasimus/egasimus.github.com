@@ -142,13 +142,13 @@
 
       <div class="intro">
 
-        <div class="card">
+        <div class="card" itemscope itemtype="https://schema.org/Person">
           <div class="card-section">
-            <h1>Adam B. Avramov</h1>
-            <h2><em>Full-stack Software Engineer</em></h2>
+            <h1 itemprop="name">Adam B. Avramov</h1>
+            <h2 itemprop="jobTitle"><em>Full-stack Software Engineer</em></h2>
           </div>
           <div class="card-section">
-            <h3><a href="mailto:adam.b.avramov@gmail.com">adam.b.avramov@gmail.com</a></h3>
+            <h3 itemprop="email"><a href="mailto:adam.b.avramov@gmail.com">adam.b.avramov@gmail.com</a></h3>
             <h3><a target="_blank" href="https://github.com/egasimus">https://github.com/egasimus</a></h3>
             <h3><a href="https://pph.me/egasimus">https://pph.me/egasimus</a></h3>
           </div>
@@ -175,15 +175,11 @@
 
       <section class="history">
         <table>
-          <tr>
-            <td>
-              <strong>2021&#8209;2026.</strong><br>
-              Platform coordinator.<br>
-              <em><a href="https://archive.is/lR2Ua">Hack.bg</a></em><br>
-            </td>
+          <tr itemscope itemtype="https://schema.org/Organization">
+            <td><strong>2021&#8209;2026.</strong><br>Platform coordinator.<br><em><a href="https://archive.is/lR2Ua" itemprop="name">Hack.bg</a></em><br></td>
             <td>
               <p><strong>Designed, implemented, and maintained</strong> open source and in-house frameworks, tooling, and utilities in <a href="https://262.ecma-international.org/">ECMAScript</a> for <a href="https://nodejs.org">Node.js</a> and <a href="https://deno.com/">Deno</a>.</p>
-              <p><strong>Built and shipped</strong> greenfield projects with <a href="https://rust-lang.org/">Rust</a>, <a href="https://webassembly.org/index.html">WebAssembly</a>, and <a href="https://www.typescriptlang.org/">TypeScript</a>.</p>
+              <p><strong>Built and shipped</strong> greenfield projects with <a href="https://rust-lang.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">Rust</a>, <a href="https://webassembly.org/index.html" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">WebAssembly</a>, and <a href="https://www.typescriptlang.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">TypeScript</a>.</p>
               <p><strong>Deployed and maintained</strong> FOSS-based BizDev stack on <a href="https://nixos.org/">NixOS</a>, <a href=https://opencontainers.org/"">OCI</a>/<a href="https://podman.io/">Podman</a>, and popular ethical software solutions. </p>
               <p><strong>Developed CI workflows for self-hosted Git forge</strong>: dockerizing <a href="https://nextjs.org/">Next.js</a> projects to be deployed without the Vercel lock-in; <a href="https://about.gitlab.com/topics/gitops/">GitOps</a>-style CD from various repos to private container registry; etc.</p>
               <!--<p>Dealt with the 2022Q2 ESM crisis: Node 16 and TypeScript simultaneously evolved in opposite directions, breaking the very ES Module-based workflows they were nudging people towards. Ubik to the rescue, generating ubiquitously usable TS/ESM/CJS packages using some AST rewriting.</p>-->
@@ -200,17 +196,13 @@
               </ul>
             </td>
           </tr>
-          <tr>
-            <td>
-              <strong>2018&#8209;2020.</strong><br>
-              Senior software engineer.<br>
-              <em><a href="https://archive.is/CPAGw">Acasus</a></em><br>
-            </td>
+          <tr itemscope itemtype="https://schema.org/Organization">
+            <td><strong>2018&#8209;2020.</strong><br>Senior software engineer.<br><em><a href="https://archive.is/CPAGw" itemprop="name">Acasus</a></em><br></td>
             <td>
               <p><strong>Core contributor to monitoring platform</strong> empowering health and education reforms in developing countries, rolled out by NGOs such as <a href="https://www.gavi.org/">Gavi</a> and <a href="https://www.gatesfoundation.org/">the Bill &amp; Melinda Gates Foundation</a>.</p>
               <p><strong>Built <a href="https://kubernetes.io/">Kubernetes</a>-centric</strong> <a href="https://en.wikipedia.org/wiki/Extract,_transform,_load">ETL</a> system on <a href="https://docs.cloud.google.com">Google Cloud Platform</a> to ingest data into <a href="https://docs.cloud.google.com/bigquery/docs/introduction">BigQuery</a>.</p>
               <p><strong>Optimized performance</strong> of endpoint apps (<a href="https://react.dev/">React</a>, <a href="https://reactnative.dev/">React Native</a>).</p>
-              <p><strong>Bridged process gaps</strong> using <a href="https://www.gnu.org/software/bash/">Bash</a> and <a href="https://nodejs.org/en">Node.js</a> scripting.</p>
+              <p><strong>Bridged process gaps</strong> using <a href="https://www.gnu.org/software/bash/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">Bash</a> and <a href="https://nodejs.org/en">Node.js</a> scripting.</p>
             </td>
             <td class="projects">
               <ul>
@@ -221,16 +213,12 @@
               </ul>
             </td>
           </tr>
-          <tr>
-            <td>
-              <strong>2017&#8209;2018.</strong><br>
-              Full-stack developer.<br>
-              <em><a href="https://archive.is/lhFmY">AII Data Processing</a><em><br>
-            </td>
+          <tr itemscope itemtype="https://schema.org/Organization">
+            <td><strong>2017&#8209;2018.</strong><br>Full-stack developer.<br><em><a href="https://archive.is/lhFmY" itemprop="name">AII Data Processing</a><em><br></td>
             <td>
               <p><strong>Led adoption of verifiable development workflows</strong> based on containers (<a href="https://www.docker.com/">Docker</a>), continuous integration (<a href="https://docs.gitlab.com/ci/">GitLab CI</a>), and test-driven development (<a href="https://docs.pytest.org/en/stable/">PyTest</a>).</p>
               <p><strong>Designed and built</strong> a greenfield SPA (<a href="https://262.ecma-international.org/6.0/'>ES6</a>, <a href="https://webpack.js.org/">Webpack</a>, <a href="https://vuejs.org/'>Vue.js</a>, <a href="https://d3js.org/">D3.js</a>) to expose data insights from ADP's pioneering ML R&D team.</p>
-              <p><strong>Contributed to full-stack BI solutions</strong>: services for data collection, processing, and aggregation (<a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://www.python.org/downloads/">Python 3</a>, <a href="https://www.djangoproject.com/">Django</a>).</p>
+              <p><strong>Contributed to full-stack BI solutions</strong>: services for data collection, processing, and aggregation (<a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://www.python.org/downloads/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">Python 3</a>, <a href="https://www.djangoproject.com/">Django</a>).</p>
             </td>
             <td class="projects">
               <ul>
@@ -242,12 +230,8 @@
               </ul>
             </td>
           </tr>
-          <tr>
-            <td>
-              <strong>2016&#8209;2017.</strong><br>
-              Web developer.<br>
-              <em>Freelance.</em><br>
-            </td>
+          <tr itemscope>
+            <td><strong>2016&#8209;2017.</strong><br>Web developer.<br><em>Freelance.</em><br></td>
             <td>
               <p><strong>Toured the continent</strong> by hitch-hike, train, and ferry, establishing multicultural immersion, occasionally supplementing income with low-stakes client work.</p>
               <p>Helped a real estate agency from the United States <strong>make sense of their sprawling <a href="https://laravel.com/">Laravel</a> codebase</strong>.</p>
@@ -260,12 +244,8 @@
               </ul>
             </td>
           </tr>
-          <tr>
-            <td>
-              <strong>2014&#8209;2016.</strong><br>
-              Python/JS developer.<br>
-              <em><a href="https://archive.is/u8bIQ">Lounge Logic</a></em><br>
-            </td>
+          <tr itemscope itemtype="https://schema.org/Organization">
+            <td><strong>2014&#8209;2016.</strong><br>Python/JS developer.<br><em><a href="https://archive.is/u8bIQ" itemprop="name">Lounge Logic</a></em><br></td>
             <td>
               <p><strong>Spearheaded digital experience projects</strong> for the UK broadcasting industry:</p>
               <ul>
@@ -274,8 +254,8 @@
                 <li><strong>Video transcoding</strong> setup on <a href="https://aws.amazon.com/elastictranscoder/details/">AWS Elastic Transcoder</a>.</li>
                 <li><strong>Platform engineering</strong> for smart TVs (<a href="https://www.lg.com/us/webos">LG WebOS</a>, <a href="https://www.tizen.org/">Samsung Tizen</a>), set-top boxes (<a href="https://www.roku.com/">Roku</a>, <a href="https://www.youview.com/">YouView</a>), and the Amazon Kindle File (with <a href="https://cordova.apache.org/">Apache Cordova</a>).</li>
               </ul>
-              <p><strong>Experimented</strong> with <a href="https://clojure.org/">Clojure</a> and <a href="https://www.haskell.org/">Haskell</a> for live coding.</p>
-              <p><strong>Wrote</strong> a real-time music instrument in <a href="https://www.c-language.org/">C</a> with <a href="https://jackaudio.org/">JACK2</a>.</p>
+              <p><strong>Experimented</strong> with <a href="https://clojure.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">Clojure</a> and <a href="https://www.haskell.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">Haskell</a> for live coding.</p>
+              <p><strong>Wrote</strong> a real-time music instrument in <a href="https://www.c-language.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">C</a> with <a href="https://jackaudio.org/">JACK2</a>.</p>
               <p><strong>Learned Linux administration</strong> with <a href="https://www.debian.org/">Debian</a> and <a href="https://archlinux.org/">Arch Linux</a>.</p>
             </td>
             <td class="projects">
@@ -286,13 +266,8 @@
               </ul>
             </td>
           </tr>
-          <tr>
-            <td>
-              <strong>2012&#8209;2013.</strong><br>
-              PHP/Python developer.<br>
-              Technical writer.<br>
-              <em>Freelance.</em><br><br>
-            </td>
+          <tr itemscope itemtype="https://schema.org/Organization">
+            <td><strong>2012&#8209;2013.</strong><br>PHP/Python developer.<br>Technical writer.<br><em>Freelance.</em><br><br></td>
             <td>
               <p><strong>Delivered custom CRM system</strong> for an asset management company, using <a href="https://www.djangoproject.com/">Django</a> and <a href="https://www.mysql.com/">MySQL</a>.</p>
               <p><strong>Authored teaching materials</strong> for front-end development.</p>
@@ -305,12 +280,8 @@
               </ul>
             </td>
           </tr>
-          <tr>
-            <td>
-              <strong>2012.</strong><br>
-              Student.<br>
-              <em>MU-Varna</em><br>
-            </td>
+          <tr itemscope itemtype="https://schema.org/EducationalOrganization">
+            <td><strong>2012.</strong><br>Student.<br><em itemprop="name">MU-Varna</em><br></td>
             <td>
               <p><strong>Fun fact about me:</strong> instead of studying for my intended career
                 progression as electronics engineer, I got to do a couple semesters of medicine
@@ -324,14 +295,10 @@
               </ul>
             </td>
           </tr>
-          <tr>
+          <tr itemscope itemtype="https://schema.org/Organization">
+            <td><strong>2011&#8209;2012.</strong><br>PHP developer.<br><em itemprop="name">MyBGAgent Real Estate<em></td>
             <td>
-              <strong>2011&#8209;2012.</strong><br>
-              PHP developer.<br>
-              <em>MyBGAgent Real Estate<em>
-            </td>
-            <td>
-              <p><strong>Developed advanced search engine</strong> for real estate listings with <a href="https://www.php.net/">PHP</a>, hand-crafted <a href="https://www.mysql.com/">MySQL</a> queries, <a href="https://jquery.com/">jQuery</a>, and <a href="https://www.w3.org/TR/SVG2/">SVG</a>.</p>
+              <p><strong>Developed advanced search engine</strong> for real estate listings with <a href="https://www.php.net/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">PHP</a>, hand-crafted <a href="https://www.mysql.com/">MySQL</a> queries, <a href="https://jquery.com/">jQuery</a>, and <a href="https://www.w3.org/TR/SVG2/">SVG</a>.</p>
               <p><strong>Optimized UX</strong> of <a href="https://www.opencart.com/">OpenCart</a>-based backoffice platform to facilitate data entry.</p>
               <p><strong>Reverse-engineered</strong> nation-wide real estate aggregator to enable bulk uploads of real estate listings.</p>
               <p><strong>Upgraded customer-facing Web presence</strong> to Web 2.0 sensibilities.</p>
@@ -343,13 +310,11 @@
               </ul>
             </td>
           </tr>
-          <tr>
+          <tr itemscope itemtype="https://schema.org/EducationalOrganization">
+            <td><strong>2011.</strong><br>Graduation!<br><em itemprop="name">MG-Varna</em></td>
             <td>
-              <strong>2011.</strong><br>Graduation!<br><em>MG-Varna</em>
-            </td>
-            <td>
-              <p><strong>Built and demoed</strong> N-body astrophysical simulation (<a href="https://isocpp.org/">C++</a>, <a href="https://www.opengl.org/">OpenGL</a>).</p>
-              <p><strong>Attempted</strong> GUI development under Ubuntu (<a href="https://www.python.org/">Python</a>, <a href="https://www.gtk.org/">GTK</a>).</p>
+              <p><strong>Built and demoed</strong> N-body astrophysical simulation (<a href="https://isocpp.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">C++</a>, <a href="https://www.opengl.org/">OpenGL</a>).</p>
+              <p><strong>Attempted</strong> GUI development under Ubuntu (<a href="https://www.python.org/" itemscope itemtype="https://schema.org/ComputerLanguage" itemprop="name">Python</a>, <a href="https://www.gtk.org/">GTK</a>).</p>
               <p>Made my first forays into Web development.</p>
             </td>
             <td class="projects">
